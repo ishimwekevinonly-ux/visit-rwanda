@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    background: green;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.hero {
+    height: 80vh;
+    background: linear-gradient(to right, green, yellow);
+    color: white;
+    text-align: center;
+    padding-top: 150px;
+}
+
+.hero button {
+    padding: 10px 20px;
+    border: none;
+    background: blue;
+    color: white;
+    cursor: pointer;
+}
+
+section {
+    padding: 50px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: #f2f2f2;
+    padding: 20px;
+    width: 200px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.1);
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.box {
+    background: lightgreen;
+    padding: 40px;
+    font-size: 30px;
+}
+
+form input, form textarea {
+    width: 60%;
+    margin: 10px;
+    padding: 10px;
+}
+
+form button {
+    padding: 10px 20px;
+    background: green;
+    color: white;
+    border: none;
+}
+
+footer {
+    background: black;
+    color: white;
+    padding: 10px;
+}
